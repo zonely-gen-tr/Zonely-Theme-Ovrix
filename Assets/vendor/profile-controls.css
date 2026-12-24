@@ -1,0 +1,250 @@
+html.ovx-theme body #zonely_content:has(> #zonely_aside.zn-profile-aside) > #zonely_aside.zn-profile-aside {
+  position: relative !important;
+  top: auto !important;
+  align-self: flex-start !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  border: 1px solid var(--ovrix-line) !important;
+  border-radius: 22px !important;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--ovrix-accent) 7%, var(--ovrix-surface)) 0, var(--ovrix-surface) 150px) !important;
+  box-shadow: var(--ovrix-shadow) !important;
+}
+
+html.ovx-theme body #zonely_content:has(> #zonely_aside.zn-profile-aside) > #zonely_aside.zn-profile-aside::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  height: 3px;
+  pointer-events: none;
+  border-radius: 22px 22px 0 0;
+  background: linear-gradient(90deg, transparent 4%, var(--ovrix-accent) 35%, color-mix(in srgb, var(--ovrix-accent) 28%, transparent) 72%, transparent 96%);
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside :is(.aside-secondary, .aside-workspace, .menu, .menu-wrapper) {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  background: transparent !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .aside-secondary {
+  align-items: stretch !important;
+  border-radius: inherit !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .aside-workspace {
+  margin: 0 !important;
+  padding: 18px 14px !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-content {
+  position: relative !important;
+  margin: 10px 4px 7px !important;
+  padding: 0 9px 9px !important;
+  border-bottom: 1px solid var(--ovrix-line) !important;
+  color: var(--ovrix-muted) !important;
+  font-size: 10px !important;
+  line-height: 1.3 !important;
+  font-weight: 850 !important;
+  letter-spacing: .11em !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-content::after {
+  content: none !important;
+  display: none !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-sub {
+  padding: 0 0 10px !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-item {
+  margin: 0 !important;
+  padding-block: 0 !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-link {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  min-height: 44px !important;
+  margin: 3px 0 !important;
+  padding: 7px 9px !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  color: var(--ovrix-muted) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-link::before {
+  content: none !important;
+  display: none !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .zn-profile-menu-icon {
+  display: grid !important;
+  flex: 0 0 30px !important;
+  width: 30px !important;
+  height: 30px !important;
+  place-items: center !important;
+  border: 0 !important;
+  border-radius: 9px !important;
+  color: var(--ovrix-accent) !important;
+  background: color-mix(in srgb, var(--ovrix-accent) 9%, var(--ovrix-surface-soft)) !important;
+  box-shadow: none !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .zn-profile-menu-icon svg {
+  width: 14px !important;
+  height: 14px !important;
+  stroke-width: 1.8 !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-link:hover {
+  border: 0 !important;
+  color: var(--ovrix-text) !important;
+  background: var(--ovrix-surface-soft) !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-link.active,
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-link[class*="active"] {
+  border: 0 !important;
+  color: var(--ovrix-accent) !important;
+  background: color-mix(in srgb, var(--ovrix-accent) 10%, var(--ovrix-surface)) !important;
+  box-shadow: none !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-link.active::before,
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-link[class*="active"]::before {
+  content: none !important;
+  display: none !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-link:hover .zn-profile-menu-icon {
+  background: color-mix(in srgb, var(--ovrix-accent) 13%, var(--ovrix-surface-soft)) !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-link.active .zn-profile-menu-icon,
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-link[class*="active"] .zn-profile-menu-icon {
+  color: #fff !important;
+  background: var(--ovrix-accent) !important;
+}
+
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside .menu-title {
+  padding: 0 !important;
+  color: inherit !important;
+  font-size: 11.5px !important;
+  line-height: 1.35 !important;
+  font-weight: 750 !important;
+}
+
+html.ovx-theme:is([data-theme="dark"], [data-bs-theme="dark"], .dark-theme, .dark-mode) body #zonely_content:has(> #zonely_aside.zn-profile-aside) > #zonely_aside.zn-profile-aside {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--ovrix-accent) 6%, #191919) 0, #191919 150px) !important;
+  box-shadow: 0 18px 46px rgba(0,0,0,.22) !important;
+}
+
+html.ovx-theme body #zonely_content:has(> #zonely_aside.zn-profile-aside) > #zonely_aside.zn-profile-aside,
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside :is(.aside-secondary, .aside-workspace, .menu, .menu-wrapper) {
+  overflow-y: visible !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+html.ovx-theme body #zonely_content:has(> #zonely_aside.zn-profile-aside) > #zonely_aside.zn-profile-aside::-webkit-scrollbar,
+html.ovx-theme body #zonely_content #zonely_aside.zn-profile-aside :is(.aside-secondary, .aside-workspace, .menu, .menu-wrapper)::-webkit-scrollbar {
+  width: 0 !important;
+  height: 0 !important;
+  display: none !important;
+}
+
+html.ovx-theme body #zonely_content:has(> #zonely_aside) :is(.profile-table-scroll, .gp-record-table-wrap):has(.dataTables_wrapper.zn-dt) {
+  height: auto !important;
+  max-height: none !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+}
+
+html.ovx-theme body #zonely_content:has(> #zonely_aside) .dataTables_wrapper.zn-dt {
+  height: auto !important;
+  max-height: none !important;
+  overflow-y: visible !important;
+}
+
+html.ovx-theme body #zonely_content:has(> #zonely_aside) .dataTables_wrapper.zn-dt .dataTables_scrollBody {
+  height: auto !important;
+  max-height: none !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+}
+
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt > .zn-dt-footer,
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt > .row:has(.dataTables_paginate),
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt :is(.dataTables_paginate, .dataTables_paginate .pagination) {
+  position: relative !important;
+  z-index: 2 !important;
+  overflow: visible !important;
+}
+
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt > .zn-dt-footer,
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt > .row:has(.dataTables_paginate) {
+  min-height: 60px !important;
+  padding: 12px 14px 14px !important;
+  margin-bottom: 0 !important;
+  background: var(--zn-dt-surface) !important;
+}
+
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt > :is(.zn-dt-footer, .row:has(.dataTables_paginate)) > [class*="col-"] {
+  min-height: 34px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt > :is(.zn-dt-footer, .row:has(.dataTables_paginate)) > [class*="col-"]:last-child {
+  justify-content: flex-end !important;
+}
+
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt :is(.dataTables_paginate, .dataTables_paginate .pagination) {
+  min-height: 34px !important;
+}
+
+html.ovx-theme body .select2-container--open .select2-dropdown {
+  max-height: min(320px, 52vh) !important;
+  overflow: hidden !important;
+}
+
+html.ovx-theme body .select2-container--open .select2-results > .select2-results__options,
+html.ovx-theme body .select2-container--open .select2-results__options {
+  max-height: min(240px, 42vh) !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+}
+
+@media (max-width: 991.98px) {
+  html.ovx-theme body #zonely_content:has(> #zonely_aside.zn-profile-aside) > #zonely_aside.zn-profile-aside {
+    min-height: 0 !important;
+    border-radius: 17px !important;
+  }
+}
+
+
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt .dataTables_paginate li.paginate_button.page-item {
+ display:block!important;flex:0 0 auto!important;width:auto!important;min-width:0!important;height:auto!important;min-height:0!important;padding:0!important;border:0!important;box-shadow:none!important;background:transparent!important;
+}
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt .dataTables_paginate li.paginate_button::before,
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt .dataTables_paginate li.paginate_button::after {content:none!important;}
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt .dataTables_paginate .page-link {
+ box-sizing:border-box!important;height:38px!important;min-height:38px!important;margin:0!important;box-shadow:none!important;
+}
+html.ovx-theme body #zonely_content .dataTables_wrapper.zn-dt .dataTables_paginate .pagination {
+ flex-wrap:wrap!important;height:auto!important;padding:0!important;
+}

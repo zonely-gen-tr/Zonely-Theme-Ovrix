@@ -1,0 +1,26 @@
+{
+  "id": "Ovrix",
+  "name": "Ovrix",
+  "version": "5.1.0",
+  "author": "Zonely",
+  "description": "Set off the community crest with a curved teal header and a clear list of illustrated updates.",
+  "public": true,
+  "supports": {
+    "light": true,
+    "dark": true
+  },
+  "previewLight": "/Files/Assets/img/themesimgs/ovrixlight.png",
+  "previewDark": "/Files/Assets/img/themesimgs/ovrixdark.png",
+  "category": "game",
+  "extends": "Default",
+  "base": false,
+  "role": "theme",
+  "storageMode": "standalone",
+  "assetMode": "php-static",
+  "interiorFramework": "bootstrap",
+  "previewAccent": "#78620e",
+  "localizedDescriptions": {
+    "tr_TR": "Onun gölgesinde ışık ol.",
+    "en_US": "Set off the community crest with a curved teal header and a clear list of illustrated updates."
+  }
+}
