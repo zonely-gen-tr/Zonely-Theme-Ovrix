@@ -2,11 +2,15 @@
 
 Set off the community crest with a curved teal header and a clear list of illustrated updates.
 
-[Download Ovrix 5.1.0](https://github.com/zonely-gen-tr/Zonely-Theme-Ovrix/releases/download/v5.1.0/Zonely-Ovrix-5.1.0-5aabf0dd54ae407d.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Ovrix/releases/latest) · [Checksums](SHA256SUMS.txt)
+[Download Ovrix 5.1.1](https://github.com/zonely-gen-tr/Zonely-Theme-Ovrix/releases/download/v5.1.1/Zonely-Ovrix-5.1.1-56249c1052a21d0a.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Ovrix/releases/latest) · [Checksums](SHA256SUMS.txt)
+
+## Theme preview
 
 | Light | Dark |
 | --- | --- |
-| ![Ovrix in light mode](preview/light.webp) | ![Ovrix in dark mode](preview/dark.webp) |
+| ![Ovrix in light mode](showcase/Ovrix-light.webp) | ![Ovrix in dark mode](showcase/Ovrix-dark.webp) |
+
+[Open the full light preview](showcase/Ovrix-light.webp) · [Open the full dark preview](showcase/Ovrix-dark.webp)
 
 ## Use Ovrix
 

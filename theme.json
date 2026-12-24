@@ -1,7 +1,7 @@
 {
   "id": "Ovrix",
   "name": "Ovrix",
-  "version": "5.1.0",
+  "version": "5.1.1",
   "author": "Zonely",
   "description": "Set off the community crest with a curved teal header and a clear list of illustrated updates.",
   "public": true,
@@ -9,8 +9,8 @@
     "light": true,
     "dark": true
   },
-  "previewLight": "/Files/Assets/img/themesimgs/ovrixlight.png",
-  "previewDark": "/Files/Assets/img/themesimgs/ovrixdark.png",
+  "previewLight": "Assets/img/preview-light.png",
+  "previewDark": "Assets/img/preview-dark.png",
   "category": "game",
   "extends": "Default",
   "base": false,
